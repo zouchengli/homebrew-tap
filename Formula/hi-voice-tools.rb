@@ -1,8 +1,8 @@
 class HiVoiceTools < Formula
   desc "Native macOS audio toolbox for configuring USB recorder badges"
   homepage "https://github.com/zouchengli/hi-voice-tools"
-  url "https://github.com/zouchengli/hi-voice-tools/releases/download/v1.0.0/hi-voice-tools-1.0.0.tar.gz"
-  sha256 "ce6355196db23fa1a60cbefb16feccc59ca7d190fcdea14ad7f49dce8ac80dbd"
+  url "https://github.com/zouchengli/hi-voice-tools/releases/download/v1.0.1/hi-voice-tools-1.0.1.tar.gz"
+  sha256 "e9119205e05d2eb09cc0277484cbb1ba07b8b6d30e307af62952ec580e6d3347"
   license "MIT"
 
   depends_on macos: :sonoma
