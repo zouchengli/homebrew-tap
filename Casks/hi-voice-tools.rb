@@ -7,7 +7,7 @@ cask "hi-voice-tools" do
   desc "Audio toolbox for configuring USB recording badges"
   homepage "https://github.com/zouchengli/hi-voice-tools"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Hi Voice Tools.app"
   binary "#{appdir}/Hi Voice Tools.app/Contents/Resources/hi-voice-tools"
