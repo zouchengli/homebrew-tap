@@ -10,7 +10,20 @@ cask "hi-voice-tools" do
   depends_on macos: :sonoma
 
   app "Hi Voice Tools.app"
-  binary "#{appdir}/Hi Voice Tools.app/Contents/Resources/hi-voice-tools"
+  command_wrapper "hi-voice-tools", content: <<~EOS
+    #!/bin/bash
+    set -eu
+    app="#{appdir}/Hi Voice Tools.app"
+    usage="Usage: hi-voice-tools [--path|--version]"
+    if [[ "$#" -eq 0 ]]; then exec /usr/bin/open "$app"; fi
+    if [[ "$#" -ne 1 ]]; then echo "$usage" >&2; exit 2; fi
+    case "$1" in
+      --path) echo "$app" ;;
+      --version) echo "Hi Voice Tools $(/usr/bin/plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")" ;;
+      -h|--help) echo "$usage" ;;
+      *) echo "$usage" >&2; exit 2 ;;
+    esac
+  EOS
 
   caveats <<~EOS
     The app is ad-hoc signed and has not been notarized by Apple.
