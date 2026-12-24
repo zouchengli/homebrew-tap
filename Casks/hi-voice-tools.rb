@@ -1,10 +1,10 @@
 cask "hi-voice-tools" do
-  version "1.0.2"
-  sha256 "0b7c3af07cb5a7de3e23cb65dc04682ca3db1f81c2b41a88ee52144ad87f0117"
+  version "1.1.0"
+  sha256 "9e7f51f9483528504d1b0bd21563fdf290306a791789832e9f5cdf154b45a9a4"
 
   url "https://github.com/zouchengli/hi-voice-tools/releases/download/v#{version}/Hi-Voice-Tools-#{version}-universal.zip"
   name "Hi Voice Tools"
-  desc "Audio toolbox for configuring USB recording badges"
+  desc "Audio toolbox for USB badge setup and local recording playback"
   homepage "https://github.com/zouchengli/hi-voice-tools"
 
   depends_on macos: :sonoma

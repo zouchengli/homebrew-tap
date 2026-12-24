@@ -21,6 +21,14 @@ brew install --cask zouchengli/tap/hi-voice-tools
 open -a "Hi Voice Tools"
 ~~~
 
+**Upgrading an installed Cask** — Wait for any device writes to finish and quit the app. The [1.1.0 release](https://github.com/zouchengli/hi-voice-tools/releases/tag/v1.1.0) adds six mic trials, local recording playback and inline network controls.
+
+```sh
+brew update
+brew upgrade --cask zouchengli/tap/hi-voice-tools
+hi-voice-tools --version
+```
+
 **Upgrading from the old formula** — If `brew list --formula --versions hi-voice-tools` shows 1.0.0 or 1.0.1, wait for any device writes to finish and quit the app. Run these commands once to move the launcher to the Cask. Local presets and backups are preserved.
 
 ~~~sh
